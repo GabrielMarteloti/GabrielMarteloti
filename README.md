@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Gabriel Marteloti 👋</h1>
 
 <p align="center">
-  <b>Aprendiz de Dados de Manufatura | Power BI · Python · SQL</b><br>
+  <b>Estagiário de Dados de Manufatura | Power BI · Python · SQL</b><br>
   Cursando Análise e Desenvolvimento de Sistemas na UTFPR<br>
   Construindo a transição de Analista para Engenheiro de Dados
 </p>
@@ -17,7 +17,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Trabalho como **Aprendiz de Dados de Manufatura na Allnex**, onde uso dados para apoiar a análise e a melhoria de processos produtivos. Em paralelo, curso **Análise e Desenvolvimento de Sistemas na UTFPR** e estudo para evoluir de **Analista de Dados** para **Engenheiro de Dados**.
+Trabalho como **Estagiário de Dados de Manufatura na Allnex**, onde uso dados para apoiar a análise e a melhoria de processos produtivos. Em paralelo, curso **Análise e Desenvolvimento de Sistemas na UTFPR** e estudo para evoluir de **Analista de Dados** para **Engenheiro de Dados**.
 
 Este perfil reúne meus projetos de estudo. Todos usam **dados públicos ou sintéticos**, nunca dados internos de empresa.
 
